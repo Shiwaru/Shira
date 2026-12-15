@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shira Launcher — Shiwaru</title>
+  <title>Shira Launcher - Shiwaru</title>
   <meta name="description" content="Shira Krypton es un launcher de Minecraft premium/no premium con instalación automática Vanilla, Fabric, NeoForge, OptiFine y Forge. Tab de mods y modpacks integrado, uso de GraalVM, sin Java. Todo instala con un solo click.">
   <meta name="keywords" content="Shira Launcher, Shira Highlight, Shira Krypton, Minecraft Launcher, Fabric, Forge, NeoForge, OptiFine, GraalVM, Minecraft Java, Java Launcher, Vanilla, Java, Minecraft, Shira, Shiwaru, Shaiiwaru">
   <meta name="author" content="Shiwaru">
@@ -25,20 +25,22 @@
   <div class="hidden">
     <span>
         Características de Shira Launcher
-        - Abre con 65MB de RAM nativamente
-        - Desarrollado con C++, Qt y Ultralight, no hay Electron ni Java de por medio.
-        - Interfaz moderna basada en HTML, CSS y JS 
+        - Abre con 65MB de RAM nativamente (Con aceleración por GPU)
+        - Desarrollado con C++, Qt y Neon Engine (Un motor HTML/CSS especialmente hecho para Shira), no hay Electron ni Java de por medio
+        - Interfaz moderna basada en HTML, CSS y JS
+        - Sistema de customización (Permite cambiar los colores del css directamente e importar y exportar temas)
         - Instancias 100% aisladas entre sí, no comparten carpeta base, asi que no comparten absolutamente nada entre ellas
-        - Premium y No Premium
-        - Descarga e instalación automática de Fabric, Forge, NeoForge, OptiFine y Vanilla, seleccionas lo que quieras y lanzas el juego.
+        - Login Premium y nicks No Premium, Shira no te dice que tengas que comprar el juego para probarlo
+        - Descarga e instalación automática de Fabric, Forge, NeoForge, OptiFine y Vanilla, seleccionas lo que quieras y lanzas el juego
         - Selección y descarga automática de versión de GraalVM/Java según versión del juego 
-        - Uso de GraalVM
-        - Tab de descarga de Mods + Modpacks (CurseForge y Modrinth)
+        - Uso por defecto de GraalVM en vez de Java
+        - Tab de descarga de Mods + Modpacks (Y ahora también Shaders y Texturepacks) (CurseForge y Modrinth)
+        - Tab de gestión de mods, shaders y texturepacks, te permite ver qué tienes instalado y desactivar o borrar dichos complementos por separado
         - Compatible desde 1.8.9 hasta la versión mas reciente (Última versión testeada: 26.3)
         - DiscordRPC integrado nativamente
         - Cancelación en caliente del lanzamiento y detector + bloqueo de instancias corriendo
         - Opción para mostrar todos los CMD usados por el launcher
-        - Cifrado DPAPI de cuentas premium
+        - Cifrado DPAPI de cuentas premium, para lograr una fuerte seguridad a la hora de proteger tokens
     </span>
   </div>
   <div class="orb orb-1"></div>
@@ -101,7 +103,15 @@
       </div>
       <span class="btn-arrow">→</span>
     </button>
-    
+
+    <button onclick="window.open('https://discord.gg/)', '_blank', 'noopener,noreferrer');" class="shira-btn">
+      <span class="btn-icon"><i class="fab fa-discord"></i></span>
+      <div class="btn-text">
+        <div class="btn-label">Discord</div>
+        <div class="btn-sub">Discord oficial del proyecto</div>
+      </div>
+      <span class="btn-arrow">→</span>
+    </button>
     
     <span class="card-label">Verifica la integridad de los archivos</span>
     <div class="btn-row">
@@ -223,6 +233,7 @@
     `Si encuentras errores, por favor hazme saber <a href="https://discord.gg/p8wqSsuzkx"> en mi discord </a>`,
     "pal piso loco",
     "Mira mamá, soy famoso",
+    "Shira, me gusta tu mamá",
     ""
   ];
 

@@ -526,9 +526,9 @@ body {
       display: flex;
       /* flex-direction: row; */
       justify-content: center;
-      align-items: center;
+      /* align-items: center; */
       gap: 8px;
-      width: 1000px;
+      /* width: 1000px; */
       /* height: 40px; */
     }
 
@@ -599,9 +599,9 @@ body {
       display: flex;
       /* flex-direction: row; */
       justify-content: center;
-      align-items: center;
+      /* align-items: center; */
       gap: 8px;
-      /* width: 1000px; */
+      /* min-width: 1000px; */
       /* height: 40px; */
     }
 
