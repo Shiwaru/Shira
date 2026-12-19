@@ -31,14 +31,100 @@
 
 <div id="changeLog" class="changeLog">
   <div class="card">
-      <div class="btn-label card-label" style="font-size: 25px" onclick="changeLog()">ChangeLog <span class="exit-button" style="float: right"></span></div><br>
-        <div class="main-text" onclick="toggleScript(this)"><span class="btn-ghost"> Versión v0.1.9 </span>(EN DESARROLLO)
+    <div class="btn-label card-label" style="font-size: 25px" onclick="changeLog()">ChangeLog <span class="exit-button" style="float: right"></span></div><br>
+        <div class="main-text" onclick="toggleScript(this)"><span> Versión v0.2.0 </span>(EN DESARROLLO)
           <div class="btn-sub-changelog dev">
-            > 
+            > Agregados Junctions (Capacidad de compartir carpetas)
+            <br>> Agregado gestor de contenido (Mods, Texturepacks, Shaders)
+            <br>> Corregido RAM Leak gigante del motor base
+            <br>> Reemplazado Ultralight por Neon, un motor propio de Shira alimentado por lexbor, yoga, C++ y QuickJS
+            <br>> Agregada sección de créditos
+            <br>> Agregado editor de colores al launcher (Gestor de themes)
+            <br>> Agregada función para colocar wallpapers de fondo (Y controlar su opacidad)
+            <br>> Agregado drag and drop a iconos de instancias
+            <br>> Restaurada capacidad original funcional de libgraal (Un pequeño error de código lo tenía desactivado permanentemente XD, oops)
+            <br>> Recreada lógica de los selectores/opciones de ajustes
+            <br>> Recreados visualmente todos los popups 
+            <br>> Agregados presets de tema (ui/theme/presets/*.json, con tokens y overrides) + selector en Ajustes
+            <br>> Corregido al importar un .shiratheme (o una imagen) ya presente en la galería de fondos ya la duplica
+            <br>> Corregido crash inmediato al momento de lanzamiento por bat demasiado largo
+            <br>> Corregidos bugs relativos a la muestra de gifs en el launcher
+            <br>> Agregada función para cargar videos como wallpapers
+            <br>> Corregido fondo al total de la base del launcher
+            <br>> Corregidos tiempos de carga en el lanzamiento del juego
+            <br>> Corregidos problemas de caché para versiones NeoForge y Forge para instalaciones nuevas
           </div>
         </div>
-        <div class="main-text" onclick="toggleScript(this)"><span class="btn-gold"> Versión v0.1.8 </span>(VERSIÓN ACTUAL)
+        <div class="main-text" onclick="toggleScript(this)"><span class="btn-gold"> Versión v0.1.9 </span>(VERSIÓN ACTUAL)
           <div class="btn-sub-changelog release">
+            > Cambiado renderizador main completo a Ultralight/DirectX 11
+            <br>> Agregadas algunas traducciones a inglés
+            <br>> Agregada función de resize automático de iconos importados
+            <br>> Agregado nuevo "recordatorio" de última instancia lanzada con éxito - Ahora al abrir el launcher elige la última instancia que logró lanzar, por defecto
+            <br>> Agregado sistema de iconos por instancia
+            <br>> Agregado inspector WebKit para interfaz
+            <br>> Cambios en los selectores de lenguaje
+            <br>> Cambios minimos en estética del sidebar de instancias + cuentas
+            <br>> Cambio al crear una instancia - Ahora te lleva a la última que creaste en vez de a la primera de la lista
+            <br>> Arreglados renderings de SVG rotos en interfaz
+            <br>> Arreglado crash inmediato al entrar al tab de mods
+            <br>> Arreglado copy/paste del inspector WebKit
+            <br>> Arreglado problema de selección de texto en inputs
+            <br>> Arreglada interfaz siendo totalmente seleccionable con "Ctrl + A"
+            <br>> Corregidos una serie de bugs visuales causados por Ultralight
+            <br>> Corregido error de tab switch al eliminar y crear instancias
+            <br>> Corregido error visual del indicador al cambiar idioma y al aparecer/desaparecer el tab de mods
+            <br>> Corregido error visual del indicador al crear nueva instancia 
+            <br>> Corregido bug de librerías dupeadas al instalar Fabric múltiples veces
+            <br>> Corregido bug sobre cursor no siendo responsivo ante "cursor: pointer"
+            <br>> Corregida la escala de algunos iconos en la interfaz general
+            <br>> Resuelto problema de guardado de iconos PNG
+            <br>> Eliminadas rutas de carpetas de caché externas (AppData/Local/ShiraCore)
+            <br>> Corregido proceso de instalación de modpacks abierto al cerrar el launcher
+            <br>> Corregido bug visual en dropdowns (SVG bug)
+            <br>> Corregida posición de inicio de la ventana del launcher
+            <br>> Corregido error introducido en Windows tras actualización (Windows 11 25H2) en el manejo de paginación 
+            <br>> Agregada opción para uso de Aceleración de hardware por GPU
+            <br>> Agregada opción para remover el límite de 60 FPS
+            <br>> Agregado chequeo de carpetas en ubicación vieja + Copiado de archivos y carpeta vieja
+            <br>> Agregado chequeo de mods incompatibles por modloader (Si tienes un modloader (Fabric/NeoForge/Forge) y hay mods incompatibles, te preguntará qué hacer)
+            <br>> Agregado chequeo de dependencias de mods (Si faltan dependencias, las descarga)
+            <br>> Agregado chequeo de mods duplicados (Si hay mods duplicados, los borra)
+            <br>> Cambiado el sistema de notificaciones
+            <br>> Agregado nuevo tipo de notificación
+            <br>> Arreglado ancho de las notificaciones
+            <br>> Arreglados los SVG de las notificaciones que antes no se lograban ver
+            <br>> Corregido problema heredado de escala por cambio de renderizador (Ventana principal)
+            <br>> Corregido problema de botones/traducción inicial
+            <br>> Agregada animación de entrada
+            <br>> Arreglado path de descarga de OptiFine + Ventana adyacente
+            <br>> Agregado dashboard visual para saber qué va haciendo el launcher y qué le falta hacer
+            <br>> Resueltos varios errores internos
+            <br>> Acelerado inicio de interfaz X4 (~2200ms -> ~500ms)
+            <br>> Mejorada estabilidad visual general
+            <br>> Mejorado rendimiento en frames en hasta un 150% más, comparado con versiones anteriores (v0.1.8 y v0.1.9 Previews)
+            <br>> Rehabilitado "smooth scrolling"
+            <br>> Rework al menú inicial de creación de instancia
+            <br>> Sincronizados todos los problemas de lenguaje, ahora todo está bajo un mismo sistema centralizado
+            <br>> Solucionado problema de perfiles al borrar la última instancia jugable
+            <br>> Corregido importante problema de seguridad - Tokens premiums eran visibles en todos los start.bat
+            <br>> Cambiada pantalla inicial de creación de instancias
+            <br>> Corregido bug al borrar la última instancia disponible
+            <br>> Corregido bug en el que no se detectaba el mouse al salir de la ventana
+            <br>> Creado tab de créditos
+            <br>> Resuelto problema genérico de búsqueda en tab de mods/modpacks
+            <br>> Corregidos problemas de renderizado al cambiar el ancho y largo de la ventana
+            <br>> Correcciones visuales a tab de cuentas
+            <br>> Corregido problema de margen en el borde superior al maximizar
+            <br>> Corregido problema al maximizar la ventana que se comía la taskbar de Windows y parecía un fullscreen
+            <br>> Revamp visual al tab de Cuenta + Redistribución de botones
+            <br>> Restaurada función de "Ver Perfil Premium" en cuentas premium
+            <br>> Optimizados muchos problemas de rendimiento del tab de Mods/Modpacks  
+            <br>> Agregados subtabs de Texturepacks y Shaders
+          </div>
+        </div>
+        <div class="main-text collapsable" onclick="toggleScript(this)"><span> Versión v0.1.8 </span>(VERSIÓN ACTUAL)
+          <div class="btn-sub-changelog">
             > Agregado "cancelar" para cancelar el lanzamiento en proceso
             <br>> Agregado bloqueo por instancias
             <br>> Agregada detección de Minecraft corriendo de fondo - Ya no mas "habrá lanzado el juego?"
