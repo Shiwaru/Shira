@@ -416,7 +416,7 @@ body {
 
 .card {
   overflow-y: scroll;
-  max-height: 90%;
+  max-height: 800px;
   -ms-overflow-style: none;
   scrollbar-width: none;
   margin-bottom: 50px;
